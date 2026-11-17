@@ -7,6 +7,7 @@ Use um agente especializado somente quando a análise for independente e puder a
 | Situação | Papel indicado | Precisa de subagente? |
 | --- | --- | --- |
 | Construir ou ajustar visual | Agente principal + skills de design | Não |
+| Escolher ou revisar direção visual | Diretor visual de sites | Talvez |
 | Conferir o resultado no navegador | Agente principal ou testador | Normalmente não |
 | Revisar mudança grande antes de entregar | Revisor de site | Talvez |
 | Site com login, dados, API ou pagamento | Revisor básico de segurança | Sim, se houver risco real |
