@@ -1,0 +1,15 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+
+# Dependências e saídas geradas
+node_modules/
+dist/
+build/
+coverage/
+
+# Arquivos de ferramentas e sistema
+.taste-skill/
+.DS_Store
+Thumbs.db

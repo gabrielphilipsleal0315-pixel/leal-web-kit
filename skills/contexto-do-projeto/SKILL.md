@@ -1,0 +1,30 @@
+---
+name: contexto-do-projeto
+description: Mantém o contexto de um projeto de site curto, atual e reutilizável entre sessões. Use ao iniciar, retomar ou encerrar uma etapa de desenvolvimento; não use para registrar dados sensíveis ou histórico desnecessário.
+---
+
+# Contexto do projeto
+
+## Fonte curta de verdade
+
+Mantenha um `AGENTS.md` no projeto com somente:
+
+- objetivo e público do site;
+- tecnologia e comandos confirmados;
+- onde ficam as páginas e componentes principais;
+- regras visuais e limites importantes;
+- como testar;
+- pendências atuais.
+
+Não copie conversas longas, documentação inteira, tokens, senhas, dados pessoais desnecessários ou instruções de outros projetos.
+
+## Durante o trabalho
+
+- Leia primeiro o `AGENTS.md`, os arquivos que serão alterados e um exemplo parecido do próprio projeto.
+- Carregue erros, resultados de teste e arquivos por partes relevantes, em vez de despejar saídas enormes.
+- Ao terminar uma etapa, atualize somente o que mudou: feito, pendente, decisão e como verificar.
+- Comece uma sessão nova quando o assunto mudar para outro site ou para uma tarefa sem relação.
+
+## Limite
+
+Este processo organiza o contexto; não instala compressão automática, proxy, MCP, memória compartilhada ou ferramentas externas.
