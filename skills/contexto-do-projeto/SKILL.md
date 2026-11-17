@@ -16,6 +16,8 @@ Mantenha um `AGENTS.md` no projeto com somente:
 - como testar;
 - pendências atuais.
 
+Para um portfólio ou site novo, mantenha também uma pasta pequena de entrada, por exemplo `briefing/briefing.md` e `assets/`. O briefing registra serviço, público, objetivo, tom, ação principal e restrições; `assets/` guarda somente fotos, logos, prints e provas autorizados. Diferencie material real, material temporário e pendência.
+
 Não copie conversas longas, documentação inteira, tokens, senhas, dados pessoais desnecessários ou instruções de outros projetos.
 
 ## Durante o trabalho

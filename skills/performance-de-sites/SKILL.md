@@ -23,6 +23,7 @@ Não trate uma simulação como prova de experiência em todos os celulares. Ela
 4. **JavaScript e interação:** adie scripts não essenciais; não adie código necessário para menu, formulário ou ação principal.
 5. **CSS e fontes:** evite CSS duplicado, carregue apenas fontes/pesos necessários e preserve leitura enquanto a fonte carrega.
 6. **SEO e acessibilidade:** confira que título, descrição, idioma, links, contraste e texto alternativo continuam corretos.
+7. **Movimento e mídia:** depois de medir, reduza vídeos automáticos, animações baseadas em scroll e bibliotecas pesadas que não ajudam a entender ou usar a página. Prefira transformações CSS e respeite a preferência de movimento reduzido; não remova uma interação importante sem substituí-la.
 
 ## Ferramentas opcionais
 

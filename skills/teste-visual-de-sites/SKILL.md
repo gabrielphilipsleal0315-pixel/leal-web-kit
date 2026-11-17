@@ -20,6 +20,8 @@ Confira em tela larga e celular:
 5. Imagens carregam e não deixam a página pesada sem necessidade.
 6. Teclado alcança controles importantes; foco é visível; contraste e tamanho de toque são aceitáveis.
 7. Não há mensagens de erro aparentes no navegador.
+8. Animações de entrada, scroll, hover e troca de seção não pulam, travam ou escondem conteúdo. Teste também a navegação com movimento reduzido quando ela existir.
+9. Se uma falha de movimento for difícil de descrever, grave ou capture a tela e use essa evidência para orientar a correção.
 
 ## Evidência
 

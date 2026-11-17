@@ -11,7 +11,7 @@ Fazer a página parecer criada para aquele negócio, não um template genérico 
 
 ## Antes de desenhar
 
-Confirme apenas o que muda o visual: tipo de negócio, público, ação principal, identidade existente e fotos reais disponíveis. Não invente números, avaliações, clientes, endereços, preços, horários ou resultados.
+Confirme apenas o que muda o visual: tipo de negócio, público, ação principal, identidade existente e fotos reais disponíveis. Antes de desenhar, reúna em uma pasta do projeto o briefing, fotos autorizadas, projetos/prints reais e depoimentos autorizados. Não invente números, avaliações, clientes, endereços, preços, horários ou resultados.
 
 Escolha uma direção visual compatível com o negócio:
 
@@ -25,7 +25,8 @@ Escolha uma direção visual compatível com o negócio:
 - O primeiro bloco precisa explicar o que é oferecido e ter uma ação principal clara.
 - Use uma escala consistente de fontes, espaçamentos, bordas, botões e cores.
 - Prefira fotos e materiais verdadeiros do cliente. Se usar material temporário, marque-o como pendência, sem associar logotipos ou nomes falsos.
-- Use animações pequenas e úteis: resposta de botão, foco, hover e transições curtas. Não use carrossel automático, texto piscando, parallax decorativo ou animação em toda seção.
+- Use animações pequenas e úteis: resposta de botão, foco, hover e transições curtas. Quando uma animação maior tiver função de contar o processo, revelar um projeto ou guiar o próximo passo, implemente-a por etapas e ofereça uma experiência aceitável com movimento reduzido. Não use carrossel automático, texto piscando, parallax decorativo ou animação em toda seção.
+- Em portfólios, priorize uma sequência clara: proposta e ação principal, trabalhos/provas, como funciona, bastidores ou diferenciais, e contato. Efeito visual nunca substitui trabalho, prova ou explicação concreta.
 - Construa para celular desde o começo: uma coluna quando necessário, botões tocáveis e nenhum corte horizontal.
 - Garanta contraste, foco pelo teclado, imagens com texto alternativo e títulos em ordem lógica.
 
