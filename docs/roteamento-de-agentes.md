@@ -10,6 +10,6 @@ Use um agente especializado somente quando a análise for independente e puder a
 | Conferir o resultado no navegador | Agente principal ou testador | Normalmente não |
 | Revisar mudança grande antes de entregar | Revisor de site | Talvez |
 | Site com login, dados, API ou pagamento | Revisor básico de segurança | Sim, se houver risco real |
-| Site lento após estar funcional | Agente principal; auditor posterior se necessário | Talvez |
+| Site lento após estar funcional | Especialista em performance | Talvez |
 
 Não crie subagentes para repassar mensagens, escolher uma skill simples ou repetir a mesma análise. Isso aumenta custo e contexto sem melhorar o resultado.

@@ -8,4 +8,5 @@
 - [ ] O site foi visto em desktop e celular.
 - [ ] Não há textos cortados, sobreposições ou rolagem horizontal.
 - [ ] Imagens estão nítidas e com peso razoável.
+- [ ] Se o site estiver lento ou pesado, existe uma medição e correção registrada antes de entregar.
 - [ ] Pendências e materiais temporários foram informados claramente.
