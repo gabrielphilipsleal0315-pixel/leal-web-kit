@@ -19,4 +19,4 @@ Base reutilizável para criar sites freelancers com qualidade, sem instalar um p
 3. Copie `templates/AGENTS.md` para cada novo projeto e preencha apenas fatos confirmados.
 4. Use um agente de `agents/` somente quando a revisão for independente e justificar o custo extra.
 
-As três skills locais devem ser testadas em um site real antes de virarem uma instalação global permanente no Codex.
+As três skills foram instaladas localmente no Codex como versão de teste. Elas devem ser usadas em um site real antes de serem marcadas como validadas.
