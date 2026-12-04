@@ -25,6 +25,8 @@ Não copie conversas longas, documentação inteira, tokens, senhas, dados pesso
 - Leia primeiro o `AGENTS.md`, os arquivos que serão alterados e um exemplo parecido do próprio projeto.
 - Carregue erros, resultados de teste e arquivos por partes relevantes, em vez de despejar saídas enormes.
 - Ao terminar uma etapa, atualize somente o que mudou: feito, pendente, decisão e como verificar.
+- Para integrações relevantes, registre o estado observado, data, ambiente e evidência sucinta; revalide descrições antigas antes de tratá-las como atuais.
+- Mantenha uma lista curta de dados comerciais confirmados e pendentes de confirmação pelo cliente, sem inventar informações.
 - Comece uma sessão nova quando o assunto mudar para outro site ou para uma tarefa sem relação.
 
 ## Limite
