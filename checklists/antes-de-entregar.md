@@ -10,6 +10,7 @@ Use este checklist em cada projeto de cliente. Marque apenas o que foi verificad
 - [ ] Não existem dados, depoimentos, fotos ou resultados inventados; os materiais têm autorização.
 - [ ] Menu, botões, links, WhatsApp e formulário, quando existir, foram testados e levam ao destino correto.
 - [ ] Nome, serviços, preços, horários, endereço e contatos foram comparados com informações confirmadas.
+- [ ] Dados comerciais confirmados e informações que aguardam confirmação do cliente foram separados.
 - [ ] Textos provisórios, erros de português e pendências foram identificados.
 
 ## Celular, acessibilidade e movimento
@@ -23,6 +24,8 @@ Use este checklist em cada projeto de cliente. Marque apenas o que foi verificad
 ## Formulários e agendamento — quando existirem
 
 - [ ] Campos obrigatórios, validação, mensagens de erro e confirmação foram verificados.
+- [ ] Quando houver agenda, a configuração de serviços, duração e horários disponíveis foi conferida antes de testar reservas; impedimentos foram registrados.
+- [ ] O ambiente de teste e o uso de autenticação, integrações e dados reais ou simulados foram identificados, sem confundir uma limitação da simulação com falha comprovada do produto.
 - [ ] O caminho até o WhatsApp ou agenda foi testado; um clique não comprova recebimento ou reserva concluída.
 - [ ] Recebimento e integração real foram verificados apenas quando possível e autorizado, sem enviar mensagens ou agendamentos reais sem aprovação.
 
