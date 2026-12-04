@@ -29,6 +29,10 @@ Não copie conversas longas, documentação inteira, tokens, senhas, dados pesso
 - Mantenha uma lista curta de dados comerciais confirmados e pendentes de confirmação pelo cliente, sem inventar informações.
 - Comece uma sessão nova quando o assunto mudar para outro site ou para uma tarefa sem relação.
 
+- Quando houver mais de uma versão ou ambiente, mantenha uma lista curta com finalidade, endereço, estado e data da última conferência; destaque a versão usada para testes e apresentação.
+- Atualize afirmações superadas no estado atual e preserve decisões históricas importantes em registro separado, sem manter instruções contraditórias como atuais.
+- Se testes criarem dados fictícios em serviços conectados, registre o que foi criado, onde e se foi removido; não exclua dados sem a autorização necessária.
+
 ## Limite
 
 Este processo organiza o contexto; não instala compressão automática, proxy, MCP, memória compartilhada ou ferramentas externas.
