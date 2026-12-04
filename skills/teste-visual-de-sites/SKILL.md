@@ -23,6 +23,12 @@ Confira em tela larga e celular:
 8. Animações de entrada, scroll, hover e troca de seção não pulam, travam ou escondem conteúdo. Teste também a navegação com movimento reduzido quando ela existir.
 9. Se uma falha de movimento for difícil de descrever, grave ou capture a tela e use essa evidência para orientar a correção.
 
+## Agenda e autenticação, quando existirem
+
+- Antes de testar reservas, confira se serviços, duração e horários estão configurados no ambiente disponível; registre o que não for possível confirmar.
+- Identifique se autenticação, integrações e dados de teste são reais ou simulados. Uma falha em simulação pode ter outra causa; registre a evidência e não conclua que o fluxo real falhou sem verificá-lo.
+- Não faça reservas reais nem envie mensagens sem autorização. Se o fluxo não puder ser concluído, registre o bloqueio e não marque o teste completo.
+
 ## Evidência
 
 Para cada falha, registre: largura/tela, local, comportamento observado e correção aplicada. Repita a verificação da falha depois de corrigir.
