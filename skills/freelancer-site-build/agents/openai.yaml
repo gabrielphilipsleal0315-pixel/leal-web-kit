@@ -1,0 +1,3 @@
+interface:
+  display_name: "Construtor de site"
+  short_description: "Constrói o site a partir do escopo"

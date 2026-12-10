@@ -18,6 +18,13 @@ Este repositório guarda skills, papéis de revisão, modelos e checklists para 
 - `agents/`: papéis chamados apenas para revisão independente.
 - `templates/`: arquivos para copiar em novos sites.
 - `checklists/`: verificações rápidas antes de concluir.
+- `docs/`: roteamento de agentes, estudos e catálogos de referência.
+
+## Repositório público
+
+- Antes de cada commit, confira que não há segredos, nomes ou dados de clientes, telefones, e-mails ou informações pessoais.
+- Material de terceiros entra apenas como link em `docs/referencias/`, nunca como cópia ou ZIP.
+- Não adicione binários grandes (instaladores, ZIPs, vídeos, ambientes Python).
 
 ## Verificação
 

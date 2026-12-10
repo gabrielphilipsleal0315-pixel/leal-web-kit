@@ -1,0 +1,6 @@
+interface:
+  display_name: "Recriador de Tela no Figma"
+  short_description: "Subagente que recria screenshots no Figma."
+  default_prompt: "Use $agente-recriador-figma para recriar esta screenshot como uma tela editável no Figma usando um subagente real."
+policy:
+  allow_implicit_invocation: true
