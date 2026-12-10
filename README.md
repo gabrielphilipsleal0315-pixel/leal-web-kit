@@ -40,3 +40,7 @@ Este repositório guarda **método**, não código de clientes. Nenhum dado de c
 ## Status
 
 Todas as skills estão em uso, mas ainda em evolução: cada uma só é marcada como validada depois de ser usada em um site real. Ferramentas de terceiros aparecem aqui apenas como link; nada é instalado por fazer parte desta lista.
+
+## Licença
+
+O conteúdo deste repositório (skills, agentes, modelos e checklists) está sob a [licença MIT](LICENSE): pode usar, copiar e adaptar, desde que mantenha o aviso de autoria. As ferramentas de terceiros citadas em `docs/referencias/` têm licenças próprias.
