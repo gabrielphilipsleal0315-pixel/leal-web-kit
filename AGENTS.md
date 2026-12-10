@@ -22,6 +22,7 @@ Este repositório guarda skills, papéis de revisão, modelos e checklists para 
 
 ## Repositório público
 
+- É proibido colocar chave de API, token, senha ou qualquer segredo em qualquer pasta do repositório. Exceção só com aprovação explícita do Philip, pedida antes do commit.
 - Antes de cada commit, confira que não há segredos, nomes ou dados de clientes, telefones, e-mails ou informações pessoais.
 - Material de terceiros entra apenas como link em `docs/referencias/`, nunca como cópia ou ZIP.
 - Não adicione binários grandes (instaladores, ZIPs, vídeos, ambientes Python).
