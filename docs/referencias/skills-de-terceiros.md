@@ -38,6 +38,10 @@ Para detalhes de animação e vídeo (prioridade, licença e cuidados de cada it
 
 - Ainda sem link registrado: agent-build, agent-flow, agent-skills, context-mode, graphify, headroom, OpenJarvis, rtk, ponytail, rea, Codex-Skills.
 
+## Sistemas de sites para freelancers
+
+- [skynet-site-system](https://github.com/waseemnasir2k26/skynet-site-system) (MIT) — playbook da SkynetLabs com paletas por nicho, perguntas de escopo e modelo de proposta.
+
 ## Projetos de referência
 
 - [Openfront Barbershop](https://github.com/openshiporg/openfront-barbershop) (MIT) — sistema de agendamento para barbearia, guardado como referência de funcionalidades.
