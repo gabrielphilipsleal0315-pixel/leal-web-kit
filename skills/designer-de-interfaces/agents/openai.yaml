@@ -1,0 +1,4 @@
+interface:
+  display_name: "Designer de Interfaces"
+  short_description: "Melhora o visual e a usabilidade de sites e aplicativos."
+  default_prompt: "Quero melhorar o design desta tela."

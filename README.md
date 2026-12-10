@@ -1,25 +1,42 @@
 # Freelancer Site System
 
-Base reutilizável para criar sites freelancers com qualidade, sem instalar um pacote grande de uma vez.
+Meu kit de trabalho para criar sites como freelancer: as skills (instruções para assistentes de IA), os papéis de revisão, os modelos e os checklists que uso do primeiro contato com o cliente até a entrega.
 
-## Conteúdo
+Este repositório guarda **método**, não código de clientes. Nenhum dado de cliente, senha ou chave fica aqui.
 
-- `skills/padrao-visual-freelancer`: direção visual e revisão contra aparência genérica.
-- `skills/teste-visual-de-sites`: checagem real em desktop e celular antes da entrega.
-- `skills/contexto-do-projeto`: regras curtas por projeto para reduzir contexto perdido.
-- `skills/performance-de-sites`: melhoria proporcional de velocidade, imagens e Core Web Vitals.
-- `templates/AGENTS.md`: ponto de partida para cada site.
-- `checklists/antes-de-entregar.md`: lista rápida de verificação final.
-- `agents/`: papéis reutilizáveis para revisão, teste e segurança proporcional.
-- `AGENTS.md`: regras deste próprio repositório.
+> As skills foram escritas primeiro para o **Codex** (OpenAI). Elas usam o formato aberto `SKILL.md` (cabeçalho com `name` e `description`), que também funciona no **Claude Code**. Os arquivos `agents/openai.yaml` dentro de algumas skills só servem para o Codex.
 
-## Como usar
+## O fluxo de um site
 
-1. Use `padrao-visual-freelancer` durante a construção visual.
-2. Use `teste-visual-de-sites` antes de considerar qualquer site pronto.
-3. Copie `templates/AGENTS.md` para cada novo projeto e preencha apenas fatos confirmados.
-4. Use um agente de `agents/` somente quando a revisão for independente e justificar o custo extra.
+| Etapa | Skill | Para que serve |
+| --- | --- | --- |
+| 1. Encontrar clientes | [`freelancer-site-prospecting`](skills/freelancer-site-prospecting/SKILL.md) | Escolher nicho e região e escrever abordagens personalizadas, sem spam. |
+| 2. Conversar com o cliente | [`entrevista-cliente-site`](skills/entrevista-cliente-site/SKILL.md) | Perguntas certas para descobrir o que o cliente precisa e virar um briefing. |
+| 3. Fechar o escopo | [`freelancer-site-briefing`](skills/freelancer-site-briefing/SKILL.md) | Transformar o briefing em escopo, proposta e próximos passos. |
+| 4. Guardar o contexto | [`contexto-do-projeto`](skills/contexto-do-projeto/SKILL.md) | Manter um resumo curto e atual do projeto entre sessões. |
+| 5. Construir | [`freelancer-site-build`](skills/freelancer-site-build/SKILL.md) | Construir só o que foi aprovado, leve e responsivo. |
+| 5. Construir (visual) | [`padrao-visual-freelancer`](skills/padrao-visual-freelancer/SKILL.md) | Direção visual própria e revisão contra aparência genérica. |
+| 6. Testar | [`teste-visual-de-sites`](skills/teste-visual-de-sites/SKILL.md) | Conferir o site de verdade no desktop e no celular. |
+| 6. Testar | [`freelancer-site-qa`](skills/freelancer-site-qa/SKILL.md) | Revisão final de navegação, formulários e riscos básicos. |
+| 6. Testar (se estiver lento) | [`performance-de-sites`](skills/performance-de-sites/SKILL.md) | Melhorar velocidade depois de uma medição real. |
+| 7. Entregar | [`freelancer-site-handoff`](skills/freelancer-site-handoff/SKILL.md) | Entrega organizada: acessos, domínio, manutenção e pendências. |
+| 8. Aprender | [`retrospective-de-sites`](skills/retrospective-de-sites/SKILL.md) | Retrospectiva com erros, acertos e melhorias para o próximo projeto. |
 
-Para um site lento, use `performance-de-sites` depois de ter uma medição real. O Web Quality Gate e o Lighthouse Skill Pack são opções por projeto; não fazem parte da instalação global deste repositório.
+## Skills de apoio
 
-As três skills foram instaladas localmente no Codex como versão de teste. Elas devem ser usadas em um site real antes de serem marcadas como validadas.
+| Skill | Para que serve |
+| --- | --- |
+| [`designer-de-interfaces`](skills/designer-de-interfaces/SKILL.md) | Melhorar visual e usabilidade de sites, apps e dashboards. |
+| [`agente-recriador-figma`](skills/agente-recriador-figma/SKILL.md) | Recriar uma screenshot como tela editável no Figma, sem redesenhar. |
+| [`pesquisador-de-skills-github`](skills/pesquisador-de-skills-github/SKILL.md) | Pesquisar e comparar skills e ferramentas no GitHub antes de criar ou instalar algo. |
+
+## Outras pastas
+
+- [`agents/`](agents/): papéis de revisão independente (diretor visual, revisor, testador, segurança, performance). Veja [quando usar cada um](docs/roteamento-de-agentes.md).
+- [`checklists/antes-de-entregar.md`](checklists/antes-de-entregar.md): lista de verificação final de cada site.
+- [`templates/AGENTS.md`](templates/AGENTS.md): modelo para copiar em cada novo projeto.
+- [`docs/referencias/`](docs/referencias/): estudos e catálogos, incluindo [ferramentas de animação e vídeo](docs/referencias/catalogo-animacao-e-video.md) e [skills de terceiros que estudo](docs/referencias/skills-de-terceiros.md).
+
+## Status
+
+Todas as skills estão em uso, mas ainda em evolução: cada uma só é marcada como validada depois de ser usada em um site real. Ferramentas de terceiros aparecem aqui apenas como link; nada é instalado por fazer parte desta lista.

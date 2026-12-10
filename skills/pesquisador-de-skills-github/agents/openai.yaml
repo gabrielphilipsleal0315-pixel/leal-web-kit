@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pesquisador de Skills GitHub"
+  short_description: "Encontra e avalia skills e agentes no GitHub sem instalar nada."
